@@ -21,6 +21,7 @@ public class BookingService {
         this.customerRepository = customerRepository;
         this.bookingRepository = bookingRepository;
     }
+
     //add booking
     public BookingResponseDTO addNewBooking(BookingRequestDTO bookingRequestDTO){
         int id = bookingRepository.getAllBookings().size() +1;

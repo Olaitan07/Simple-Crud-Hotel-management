@@ -13,6 +13,7 @@ public class RoomService {
             this.roomRepository = roomRepository;
         }
 
+
         //find room by ID
         public Room findRoomById(int id) {
             Room foundRoom = roomRepository.findById(id);
@@ -42,7 +43,7 @@ public class RoomService {
             return roomRepository.findByIsAvailable(true);
         }
         // find all unavailable room
-    public List<Room> getUnavailableRooms(boolean isAvailble){
+        public List<Room> getUnavailableRooms(boolean isAvailble){
             return roomRepository.findByIsAvailable(false);
 
         }

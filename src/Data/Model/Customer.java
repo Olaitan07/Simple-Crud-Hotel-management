@@ -7,6 +7,9 @@ public class Customer {
     private String phoneNumber;
     private String email;
 
+//    public Customer(int i, String lukman) {
+//    }
+
     public int getCustomerId() {
         return customerId;
     }
@@ -45,5 +48,16 @@ public class Customer {
 
     public void setId(int id) {
         this.id = id;
+    }
+
+    @Override
+    public String toString() {
+        return "Customer{" +
+                "customerId=" + customerId +
+               // ", id=" + id +
+                ", name='" + name + '\'' +
+                ", phoneNumber='" + phoneNumber + '\'' +
+                ", email='" + email + '\'' +
+                '}';
     }
 }

@@ -7,6 +7,8 @@ public class Room {
     private boolean isAvailable = true;
 
 
+
+
     public int getId() {
         return id;
     }
@@ -38,4 +40,5 @@ public class Room {
     public void setAvailable(boolean available) {
         isAvailable = available;
     }
+
 }

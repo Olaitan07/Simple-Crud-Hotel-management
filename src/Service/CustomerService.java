@@ -27,13 +27,13 @@ public class CustomerService {
         }
 
         Customer newCustomer = new Customer();
-
-        newCustomer.setId(customerRequestDTO.getCustomerId()); // FIXED! Set ID here
+        int id = customerRepository.getAllCustomers().size() + 1;
+        newCustomer.setCustomerId(id);
         newCustomer.setName(customerRequestDTO.getName());
         newCustomer.setEmail(customerRequestDTO.getEmail());
         newCustomer.setPhoneNumber(customerRequestDTO.getPhoneNumber());
-
         customerRepository.add(newCustomer);
+
 
         CustomerResponseDTO customerResponseDTO = new CustomerResponseDTO();
         customerResponseDTO.setMessage("Customer created successfully");
