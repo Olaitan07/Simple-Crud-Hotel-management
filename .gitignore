@@ -1,31 +1,74 @@
 ### IntelliJ IDEA ###
-out/
+#############################
+# Build Output (Java)
+#############################
+/out/
+/target/
+/build/
+/bin/
+
+#############################
+# Prevent accidentally ignoring source folder builds
+#############################
 !**/src/main/**/out/
 !**/src/test/**/out/
-
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+#############################
+# IntelliJ IDEA
+#############################
+.idea/
+*.iml
+*.ipr
+*.iws
 
-### VS Code ###
+#############################
+# VS Code
+#############################
 .vscode/
 
-### Mac OS ###
-.DS_Store
-lib/
+#############################
+# Eclipse
+#############################
+.classpath
+.project
+.settings/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+#############################
+# NetBeans
+#############################
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+#############################
+# Java binaries
+#############################
+*.class
+
+#############################
+# JAR files (DO NOT TRACK)
+#############################
 *.jar
+lib/
+
+#############################
+# OS Files
+#############################
+.DS_Store
+Thumbs.db
+
+#############################
+# IDE cache or metadata
+#############################
+
+# JetBrains Copilot (if exists)
+copilot-data/
+
